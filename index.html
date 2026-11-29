@@ -3,121 +3,514 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Bouture : appels d'offres espaces verts</title>
+<title>Bouture : appels d'offres espaces verts et mémoires techniques pour paysagistes</title>
+<meta name="description" content="Chaque lundi, les appels d'offres d'espaces verts de votre département avec un avis clair. Et votre mémoire technique rédigé en 48 h. Veille gratuite, premier dossier à moitié prix.">
+<link rel="canonical" href="https://boutureao.fr/">
+<meta name="theme-color" content="#2f6b3f">
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
 <link rel="icon" href="favicon-32.png" sizes="32x32" type="image/png">
 <link rel="apple-touch-icon" href="apple-touch-icon.png">
-<meta name="description" content="Les appels d'offres espaces verts de votre secteur chaque semaine, et vos mémoires techniques rédigés pour vous.">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="fr_FR">
+<meta property="og:site_name" content="Bouture">
+<meta property="og:url" content="https://boutureao.fr/">
+<meta property="og:title" content="Bouture : gagnez des marchés publics d'espaces verts sans y passer vos soirées">
+<meta property="og:description" content="La veille des appels d'offres de votre département chaque lundi, et votre mémoire technique rédigé en 48 h.">
+<meta property="og:image" content="https://boutureao.fr/img/partage.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
 <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="preload" as="image" href="img/hero-560.webp" imagesrcset="img/hero-560.webp 560w, img/hero-900.webp 900w" imagesizes="(max-width: 860px) 100vw, 440px" type="image/webp">
 <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@graph":[
+{"@type":"Organization","@id":"https://boutureao.fr/#org","name":"Bouture","url":"https://boutureao.fr/","logo":"https://boutureao.fr/apple-touch-icon.png","email":"contact@boutureao.fr","address":{"@type":"PostalAddress","addressLocality":"Agen","addressCountry":"FR"}},
+{"@type":"Service","name":"Veille et réponse aux appels d'offres d'espaces verts","serviceType":"Aide à la réponse aux marchés publics","provider":{"@id":"https://boutureao.fr/#org"},"areaServed":{"@type":"Country","name":"France"},"audience":{"@type":"BusinessAudience","name":"Entreprises d'espaces verts et de paysage"},
+"offers":[
+{"@type":"Offer","name":"Veille","price":"49","priceCurrency":"EUR","url":"https://buy.stripe.com/3cIaEZbqA6N12MF0rO2VG00"},
+{"@type":"Offer","name":"Pro","price":"249","priceCurrency":"EUR","url":"https://buy.stripe.com/bJe4gBamwfjxcnfa2o2VG01"},
+{"@type":"Offer","name":"Dossier à l'unité","price":"390","priceCurrency":"EUR","url":"https://buy.stripe.com/4gMfZjeCM6N1bjb5M82VG02"}]},
+{"@type":"FAQPage","mainEntity":[
+{"@type":"Question","name":"Qui rédige les mémoires techniques ?","acceptedAnswer":{"@type":"Answer","text":"Un assistant spécialisé, basé sur l'intelligence artificielle, rédige à partir de vos informations. Chaque dossier est relu une seconde fois avant de vous être envoyé, puis c'est vous qui validez."}},
+{"@type":"Question","name":"Et le chiffrage ?","acceptedAnswer":{"@type":"Answer","text":"Vos prix restent votre décision. Nous préparons la structure du bordereau, vous remplissez les montants."}},
+{"@type":"Question","name":"Je n'ai jamais répondu à un marché public. Est-ce pour moi ?","acceptedAnswer":{"@type":"Answer","text":"Oui. Nous vous indiquons les marchés accessibles à votre taille et la liste des pièces administratives à préparer, une par une."}},
+{"@type":"Question","name":"Puis-je arrêter quand je veux ?","acceptedAnswer":{"@type":"Answer","text":"Oui. Les abonnements Veille et Pro sont sans engagement : vous arrêtez quand vous voulez, sans frais."}}
+]}]}
+</script>
 <style>
-:root{--bg:#f7f6f1;--surface:#ffffff;--ink:#1d2a22;--muted:#5b6b60;--line:#e2e4dc;--green:#2f6b3f;--green-ink:#ffffff;--soft:#e6efe4;}
-@media (prefers-color-scheme: dark){:root:not([data-theme="light"]){--bg:#121713;--surface:#1a211c;--ink:#e9efe8;--muted:#a3b2a6;--line:#2c362f;--green:#6fbf83;--green-ink:#0f1a12;--soft:#1f2c22;}}
-:root[data-theme="dark"]{--bg:#121713;--surface:#1a211c;--ink:#e9efe8;--muted:#a3b2a6;--line:#2c362f;--green:#6fbf83;--green-ink:#0f1a12;--soft:#1f2c22;}
+:root{--bg:#f7f6f1;--surface:#ffffff;--ink:#1d2a22;--muted:#56665b;--line:#e2e4dc;--green:#2f6b3f;--green-dark:#24552f;--green-ink:#ffffff;--soft:#e6efe4;--cream:#fff6e6;--ok:#2f7a45;--mid:#b7791f;--no:#b4432f;--shadow:0 10px 30px rgba(29,42,34,.10)}
+@media (prefers-color-scheme: dark){:root:not([data-theme="light"]){--bg:#121713;--surface:#1a211c;--ink:#e9efe8;--muted:#a3b2a6;--line:#2c362f;--green:#6fbf83;--green-dark:#8fd2a0;--green-ink:#0f1a12;--soft:#1f2c22;--cream:#2a2a20;--ok:#6fbf83;--mid:#e0a84c;--no:#e07a66;--shadow:0 10px 30px rgba(0,0,0,.35)}}
+:root[data-theme="dark"]{--bg:#121713;--surface:#1a211c;--ink:#e9efe8;--muted:#a3b2a6;--line:#2c362f;--green:#6fbf83;--green-dark:#8fd2a0;--green-ink:#0f1a12;--soft:#1f2c22;--cream:#2a2a20;--ok:#6fbf83;--mid:#e0a84c;--no:#e07a66;--shadow:0 10px 30px rgba(0,0,0,.35)}
 *{box-sizing:border-box}
-body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 Inter,system-ui,sans-serif}
-.wrap{max-width:1040px;margin:0 auto;padding:0 16px}
-header{display:flex;justify-content:space-between;align-items:center;padding:20px 0}
-.logo{font-family:Fraunces,serif;font-size:22px;font-weight:600;color:var(--green)}
-.btn{display:inline-block;background:var(--green);color:var(--green-ink);padding:12px 20px;border-radius:10px;text-decoration:none;font-weight:600;border:0;cursor:pointer;font-size:16px}
-.btn.ghost{background:transparent;color:var(--green);border:1.5px solid var(--green)}
-h1,h2{font-family:Fraunces,serif;line-height:1.15;margin:0 0 16px}
-h1{font-size:clamp(32px,6vw,54px);max-width:16ch}
-h2{font-size:clamp(26px,4vw,36px)}
-.hero{padding:48px 0 64px}
-.lead{font-size:19px;color:var(--muted);max-width:56ch;margin:0 0 28px}
-.row{display:flex;gap:12px;flex-wrap:wrap;align-items:center}
+html{scroll-behavior:smooth;scroll-padding-top:76px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 Inter,system-ui,-apple-system,"Segoe UI",sans-serif;-webkit-text-size-adjust:100%}
+a{color:var(--green)}
+img{max-width:100%;display:block}
+:focus-visible{outline:3px solid var(--green);outline-offset:3px;border-radius:6px}
+.wrap{max-width:1080px;margin:0 auto;padding:0 16px}
+.skip{position:absolute;left:-999px}.skip:focus{left:16px;top:8px;z-index:99;background:var(--surface);padding:8px 12px}
+
+/* En-tête */
+.top{position:sticky;top:0;z-index:20;background:color-mix(in srgb,var(--bg) 92%,transparent);backdrop-filter:saturate(1.4) blur(8px);-webkit-backdrop-filter:saturate(1.4) blur(8px);border-bottom:1px solid transparent;transition:border-color .2s}
+.top.scrolled{border-bottom-color:var(--line)}
+.top .wrap{display:flex;justify-content:space-between;align-items:center;gap:16px;height:64px}
+.logo{display:inline-flex;align-items:center;gap:10px;font-family:Fraunces,Georgia,serif;font-size:22px;font-weight:600;color:var(--green);text-decoration:none}
+.logo .mark{width:34px;height:34px;flex:none}
+nav.menu{display:flex;gap:22px;align-items:center}
+nav.menu a{color:var(--ink);text-decoration:none;font-weight:500;font-size:15px}
+nav.menu a:hover{color:var(--green)}
+nav.menu a.btn,nav.menu a.btn:hover{color:var(--green-ink)}
+@media (max-width:860px){nav.menu .hide-m{display:none}}
+
+/* Boutons */
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;background:var(--green);color:var(--green-ink);padding:13px 22px;border-radius:12px;text-decoration:none;font-weight:600;border:0;cursor:pointer;font-size:16px;line-height:1.2;transition:transform .15s,background .15s;min-height:48px;font-family:inherit}
+.btn:hover{background:var(--green-dark);transform:translateY(-1px)}
+.btn.ghost{background:transparent;color:var(--green);box-shadow:inset 0 0 0 1.5px var(--green)}
+.btn.ghost:hover{background:var(--soft)}
+.btn.sm{padding:9px 16px;min-height:40px;font-size:15px}
+.btn.block{width:100%}
+
+/* Titres */
+h1,h2,h3{font-family:Fraunces,Georgia,serif;line-height:1.15;margin:0 0 14px;font-weight:600}
+h1{font-size:clamp(34px,5.6vw,56px);letter-spacing:-.01em}
+h2{font-size:clamp(27px,3.8vw,38px);letter-spacing:-.005em}
+h3{font-size:19px;font-family:Inter,system-ui,sans-serif;font-weight:600;line-height:1.3}
+.eyebrow{display:inline-block;background:var(--soft);color:var(--green);font-size:13px;font-weight:600;padding:5px 12px;border-radius:99px;margin-bottom:14px}
+.lead{font-size:19px;color:var(--muted);max-width:58ch;margin:0 0 26px}
+.sub{color:var(--muted);max-width:62ch;margin:-4px 0 28px;font-size:17px}
+.center{text-align:center}.center .sub,.center .lead{margin-left:auto;margin-right:auto}
 .note{font-size:14px;color:var(--muted)}
-section{padding:56px 0;border-top:1px solid var(--line)}
+.row{display:flex;gap:12px;flex-wrap:wrap;align-items:center}
+
+/* Héros */
+.hero{padding:36px 0 56px}
+.hero .wrap{display:grid;grid-template-columns:1.15fr .85fr;gap:48px;align-items:center}
+.checks{list-style:none;padding:0;margin:0 0 28px;display:grid;gap:8px}
+.checks li{padding-left:30px;position:relative}
+.checks li::before{content:"";position:absolute;left:0;top:3px;width:20px;height:20px;border-radius:50%;background:var(--soft) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 20 20'%3E%3Cpath d='M5.5 10.5l3 3 6-7' fill='none' stroke='%232f7a45' stroke-width='2.2' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E") center/16px no-repeat}
+.reassure{display:flex;gap:16px;flex-wrap:wrap;margin-top:16px;font-size:14px;color:var(--muted)}
+.reassure span::before{content:"✓ ";color:var(--green);font-weight:700}
+.visual{position:relative}
+.visual picture img{width:100%;height:auto;aspect-ratio:4/5;max-height:580px;object-fit:cover;object-position:50% 30%;border-radius:22px;box-shadow:var(--shadow)}
+.mail{position:absolute;left:-36px;bottom:28px;right:28px;background:var(--surface);border:1px solid var(--line);border-radius:16px;box-shadow:var(--shadow);padding:14px 16px;font-size:14px}
+.mail .from{display:flex;justify-content:space-between;color:var(--muted);font-size:12px;margin-bottom:8px}
+.mail .from b{color:var(--ink)}
+.mail .item{display:flex;gap:10px;align-items:flex-start;padding:7px 0;border-top:1px solid var(--line)}
+.mail .item:first-of-type{border-top:0}
+.dot{flex:none;width:10px;height:10px;border-radius:50%;margin-top:6px}
+.dot.g{background:var(--ok)}.dot.o{background:var(--mid)}.dot.r{background:var(--no)}
+.mail .t{font-weight:600;line-height:1.3}
+.mail .m{color:var(--muted);font-size:12.5px}
+@media (max-width:860px){
+  .hero{padding:20px 0 40px}
+  .hero .wrap{grid-template-columns:1fr;gap:28px}
+  .visual{max-width:460px;margin:0 auto;width:100%}
+  .mail{left:12px;right:12px;bottom:12px}
+  .visual picture img{aspect-ratio:4/3;object-position:50% 25%}
+}
+
+/* Sections */
+section{padding:72px 0}
+section.alt{background:var(--surface);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+@media (max-width:640px){section{padding:52px 0}}
 .grid{display:grid;gap:16px;grid-template-columns:repeat(auto-fit,minmax(240px,1fr))}
-.card{background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:24px}
-.card h3{margin:0 0 8px;font-size:18px}
+.card{background:var(--surface);border:1px solid var(--line);border-radius:16px;padding:24px}
+section.alt .card{background:var(--bg)}
 .card p{margin:0;color:var(--muted)}
-.num{font-family:Fraunces,serif;font-size:40px;color:var(--green);line-height:1}
-.price{font-family:Fraunces,serif;font-size:34px;margin:8px 0}
-.price small{font-family:Inter,sans-serif;font-size:14px;color:var(--muted)}
-.card ul{padding-left:18px;margin:12px 0 20px;color:var(--muted)}
-.featured{border:2px solid var(--green)}
-.tag{display:inline-block;background:var(--soft);color:var(--green);font-size:13px;font-weight:600;padding:4px 10px;border-radius:99px;margin-bottom:8px}
-form{display:flex;gap:8px;flex-wrap:wrap;max-width:520px}
-input{flex:1 1 220px;padding:12px 14px;border-radius:10px;border:1px solid var(--line);background:var(--surface);color:var(--ink);font-size:16px}
-details{background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:16px 20px;margin-bottom:10px}
-summary{font-weight:600;cursor:pointer}
-details p{color:var(--muted);margin:10px 0 0}
-footer{padding:32px 0;color:var(--muted);font-size:14px;border-top:1px solid var(--line)}
-.logo{display:inline-flex;align-items:center;gap:10px}.logo .mark{width:34px;height:34px;flex:none}
+
+/* Chiffres */
+.stats{padding:0 0 56px}
+.stats .grid{grid-template-columns:repeat(3,1fr)}
+@media (max-width:760px){.stats .grid{grid-template-columns:1fr}}
+.num{font-family:Fraunces,Georgia,serif;font-size:44px;color:var(--green);line-height:1;margin-bottom:8px}
+
+/* Pourquoi */
+.why{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:24px}
+.why .ic{width:44px;height:44px;border-radius:12px;background:var(--soft);display:grid;place-items:center;margin-bottom:12px;color:var(--green)}
+.why p{color:var(--muted);margin:0}
+
+/* Exemple de veille */
+.veille{display:grid;gap:14px}
+.vitem{display:grid;grid-template-columns:auto 1fr auto;gap:16px;align-items:start;background:var(--surface);border:1px solid var(--line);border-radius:16px;padding:20px}
+.badge{display:inline-flex;align-items:center;gap:6px;font-size:13px;font-weight:600;padding:4px 10px;border-radius:99px;white-space:nowrap}
+.badge.g{background:color-mix(in srgb,var(--ok) 15%,transparent);color:var(--ok)}
+.badge.o{background:color-mix(in srgb,var(--mid) 18%,transparent);color:var(--mid)}
+.badge.r{background:color-mix(in srgb,var(--no) 15%,transparent);color:var(--no)}
+.vitem h3{margin:0 0 4px;font-size:17px}
+.vitem .meta{font-size:14px;color:var(--muted);margin-bottom:8px}
+.vitem p{margin:0;font-size:15px}
+.vitem .date{font-size:13px;color:var(--muted);text-align:right;white-space:nowrap}
+.vitem .date b{display:block;color:var(--ink);font-size:15px}
+@media (max-width:640px){.vitem{grid-template-columns:1fr;gap:8px}.vitem .badge{justify-self:start}.vitem .date{text-align:left}.vitem .date b{display:inline}}
+.source{font-size:13px;color:var(--muted);margin-top:14px}
+
+/* Étapes */
+.steps{counter-reset:s;display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:16px}
+.steps .card{position:relative;padding-top:56px}
+.steps .card::before{counter-increment:s;content:counter(s);position:absolute;top:20px;left:24px;width:28px;height:28px;border-radius:50%;background:var(--green);color:var(--green-ink);font-weight:700;display:grid;place-items:center;font-size:14px}
+.steps h3{margin-bottom:6px}
+
+/* Aperçu dossier */
+.dossier{display:grid;grid-template-columns:1fr 1fr;gap:40px;align-items:center}
+@media (max-width:860px){.dossier{grid-template-columns:1fr}}
+.paper{background:var(--surface);border:1px solid var(--line);border-radius:16px;box-shadow:var(--shadow);padding:24px 24px 8px;font-size:14px;position:relative;overflow:hidden}
+.paper .ttl{font-family:Fraunces,Georgia,serif;font-size:18px;margin-bottom:4px}
+.paper .verdict{display:inline-block;background:var(--green);color:var(--green-ink);font-weight:600;padding:3px 10px;border-radius:99px;font-size:13px;margin:6px 0 12px}
+.paper table{width:100%;border-collapse:collapse;margin-bottom:12px}
+.paper td{border-top:1px solid var(--line);padding:7px 4px;vertical-align:top}
+.paper td:last-child{text-align:right;font-weight:600;white-space:nowrap}
+.paper::after{content:"";position:absolute;left:0;right:0;bottom:0;height:60px;background:linear-gradient(transparent,var(--surface))}
+.list{list-style:none;padding:0;margin:0 0 24px;display:grid;gap:12px}
+.list li{display:grid;grid-template-columns:28px 1fr;gap:10px}
+.list li b{display:block}
+.list li span.k{width:28px;height:28px;border-radius:8px;background:var(--soft);color:var(--green);display:grid;place-items:center;font-weight:700;font-size:14px}
+.list li p{margin:0;color:var(--muted);font-size:15px}
+
+/* Comparatif */
+.compare{width:100%;border-collapse:separate;border-spacing:0;background:var(--surface);border:1px solid var(--line);border-radius:16px;overflow:hidden;font-size:15px}
+.compare th,.compare td{padding:14px 16px;text-align:left;border-top:1px solid var(--line);vertical-align:top}
+.compare thead th{border-top:0;background:var(--bg);font-size:14px}
+.compare thead th.us{background:var(--green);color:var(--green-ink)}
+.compare td.us{background:color-mix(in srgb,var(--green) 7%,var(--surface));font-weight:500}
+.compare td:first-child{font-weight:600;width:28%}
+.compare td:nth-child(2){color:var(--muted)}
+@media (max-width:640px){.compare{font-size:14px}.compare th,.compare td{padding:10px}.compare td:first-child{width:auto}}
+
+/* Tarifs */
+.prices{display:grid;gap:16px;grid-template-columns:repeat(3,1fr);align-items:stretch}
+@media (max-width:900px){.prices{grid-template-columns:1fr;max-width:480px;margin:0 auto}}
+.plan{display:flex;flex-direction:column;background:var(--surface);border:1px solid var(--line);border-radius:18px;padding:28px 24px}
+.plan.featured{border:2px solid var(--green);box-shadow:var(--shadow);position:relative}
+.plan .flag{position:absolute;top:-13px;left:24px;background:var(--green);color:var(--green-ink);font-size:13px;font-weight:600;padding:4px 12px;border-radius:99px}
+.plan h3{font-size:20px;margin:0 0 4px}
+.plan .for{color:var(--muted);font-size:14px;margin:0 0 14px}
+.price{font-family:Fraunces,Georgia,serif;font-size:40px;line-height:1;margin:6px 0 4px}
+.price small{font-family:Inter,sans-serif;font-size:15px;color:var(--muted);font-weight:400}
+.price s{font-size:22px;color:var(--muted);margin-right:6px}
+.promo{background:var(--cream);border:1px dashed var(--mid);border-radius:10px;padding:8px 12px;font-size:14px;margin:10px 0 0}
+.promo code{font-family:inherit;font-weight:700;letter-spacing:.03em}
+.plan ul{list-style:none;padding:0;margin:18px 0 22px;display:grid;gap:8px;flex:1}
+.plan li{padding-left:26px;position:relative;font-size:15px}
+.plan li::before{content:"✓";position:absolute;left:2px;color:var(--green);font-weight:700}
+.legal{text-align:center;font-size:14px;color:var(--muted);margin-top:20px}
+.roi{margin:28px auto 0;max-width:760px;background:var(--soft);border-radius:16px;padding:18px 22px;text-align:center;font-size:16px}
+
+/* Pour qui */
+.fit{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+@media (max-width:760px){.fit{grid-template-columns:1fr}}
+.fit ul{margin:10px 0 0;padding-left:20px;color:var(--muted)}
+.fit li{margin:6px 0}
+
+/* FAQ */
+.faq{max-width:780px;margin:0 auto}
+details{background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:0 20px;margin-bottom:10px}
+summary{font-weight:600;cursor:pointer;padding:18px 28px 18px 0;list-style:none;position:relative}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"+";position:absolute;right:0;top:14px;font-size:24px;color:var(--green);font-weight:400}
+details[open] summary::after{content:"−"}
+details p{color:var(--muted);margin:0 0 18px}
+
+/* Inscription */
+.signup{background:var(--green);color:var(--green-ink);border-radius:24px;padding:clamp(28px,5vw,56px);display:grid;grid-template-columns:1.1fr .9fr;gap:36px;align-items:center}
+.signup h2{color:var(--green-ink)}
+.signup p{margin:0;opacity:.92}
+.signup ul{margin:16px 0 0;padding-left:20px;opacity:.92}
+@media (max-width:860px){.signup{grid-template-columns:1fr}}
+.form{background:var(--surface);color:var(--ink);border-radius:18px;padding:22px;display:grid;gap:12px}
+.form label{font-size:14px;font-weight:600;display:grid;gap:6px}
+.form input{width:100%;padding:12px 14px;border-radius:10px;border:1px solid var(--line);background:var(--bg);color:var(--ink);font-size:16px;font-family:inherit}
+.form input:focus{outline:2px solid var(--green);outline-offset:0;border-color:var(--green)}
+.form .note{margin:0}
+.form .alt{font-size:14px;color:var(--muted);text-align:center;margin:0}
+.form .alt button{background:none;border:0;color:var(--green);font:inherit;font-weight:600;cursor:pointer;padding:0;text-decoration:underline}
+
+footer{padding:36px 0 96px;color:var(--muted);font-size:14px}
+footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
+footer a{color:inherit}
+
+/* Barre d'action mobile */
+.mbar{position:fixed;left:0;right:0;bottom:0;z-index:30;display:none;gap:8px;padding:10px 12px calc(10px + env(safe-area-inset-bottom));background:var(--surface);border-top:1px solid var(--line);box-shadow:0 -6px 20px rgba(0,0,0,.08);transform:translateY(110%);transition:transform .25s}
+.mbar.show{transform:none}
+.mbar .btn{flex:1;padding:12px 10px;font-size:15px}
+@media (max-width:760px){.mbar{display:flex}}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}.btn,.mbar{transition:none}}
 </style>
 </head>
 <body>
-<div class="wrap">
-<header>
-  <div class="logo"><svg class="mark" viewBox="0 0 100 100" aria-hidden="true"><rect width="100" height="100" rx="26" fill="#2f7a45"/><path d="M50 82V50" stroke="#fff6e6" stroke-width="6" stroke-linecap="round" fill="none"/><path d="M50 54C33 54 22 42 22 24c17 0 28 11 28 30Z" fill="#fff6e6"/><path d="M50 48c0-17 11-28 28-28 0 17-11 28-28 28Z" fill="#fff6e6"/><path d="M28 82h44" stroke="#fff6e6" stroke-width="6" stroke-linecap="round"/></svg>Bouture</div>
-  <a class="btn ghost" href="#veille">Veille gratuite</a>
+<a class="skip" href="#contenu">Aller au contenu</a>
+<header class="top" id="top">
+  <div class="wrap">
+    <a class="logo" href="./" aria-label="Bouture, accueil"><svg class="mark" viewBox="0 0 100 100" aria-hidden="true"><rect width="100" height="100" rx="26" fill="#2f7a45"/><path d="M50 82V50" stroke="#fff6e6" stroke-width="6" stroke-linecap="round" fill="none"/><path d="M50 54C33 54 22 42 22 24c17 0 28 11 28 30Z" fill="#fff6e6"/><path d="M50 48c0-17 11-28 28-28 0 17-11 28-28 28Z" fill="#fff6e6"/><path d="M28 82h44" stroke="#fff6e6" stroke-width="6" stroke-linecap="round"/></svg>Bouture</a>
+    <nav class="menu" aria-label="Menu principal">
+      <a class="hide-m" href="#comment">Comment ça marche</a>
+      <a class="hide-m" href="exemple.html">Exemple</a>
+      <a class="hide-m" href="#tarifs">Tarifs</a>
+      <a class="hide-m" href="#questions">Questions</a>
+      <a class="btn sm" href="#veille" data-goatcounter-click="cta-veille-entete">Veille gratuite</a>
+    </nav>
+  </div>
 </header>
 
+<main id="contenu">
 <div class="hero">
-  <span class="tag">Pour les entreprises d'espaces verts et de paysage</span>
-  <h1>Gagnez des marchés publics sans y passer vos soirées.</h1>
-  <p class="lead">Chaque semaine, nous vous envoyons les appels d'offres d'espaces verts de votre secteur, avec un avis clair : on y va ou pas. Quand vous décidez d'y aller, nous rédigeons le mémoire technique. Vous relisez, vous fixez vos prix, vous déposez.</p>
-  <div class="row">
-    <a class="btn" href="#veille">Recevoir la veille gratuite</a>
-    <a class="btn ghost" href="exemple.html">Voir un exemple de dossier</a>
-    <span class="note">Premier dossier à moitié prix.</span>
+  <div class="wrap">
+    <div>
+      <span class="eyebrow">Pour les entreprises d'espaces verts et de paysage</span>
+      <h1>Gagnez des marchés publics sans y passer vos soirées.</h1>
+      <p class="lead">Chaque lundi, les appels d'offres d'espaces verts de votre secteur, avec un avis clair : on y va ou pas. Quand vous décidez d'y aller, nous rédigeons le mémoire technique en 48 h.</p>
+      <ul class="checks">
+        <li>Fini les heures passées sur les plateformes à chercher les avis</li>
+        <li>Un mémoire calqué sur la grille de notation de l'acheteur</li>
+        <li>Vous relisez, vous fixez vos prix, vous déposez : rien ne part sans vous</li>
+      </ul>
+      <div class="row">
+        <a class="btn" href="#veille" data-goatcounter-click="cta-veille-hero">Recevoir la veille gratuite</a>
+        <a class="btn ghost" href="exemple.html" data-goatcounter-click="cta-exemple-hero">Voir un vrai dossier</a>
+      </div>
+      <div class="reassure"><span>Gratuit</span><span>Sans engagement</span><span>Premier dossier à moitié prix</span></div>
+    </div>
+    <div class="visual">
+      <picture>
+        <source type="image/webp" srcset="img/hero-560.webp 560w, img/hero-900.webp 900w" sizes="(max-width: 860px) 100vw, 440px">
+        <img src="img/hero-900.jpg" width="900" height="1000" alt="Un paysagiste en tenue de travail pousse une brouette sur une pelouse" fetchpriority="high">
+      </picture>
+      <div class="mail" aria-label="Aperçu d'une veille du lundi">
+        <div class="from"><span><b>Bouture</b> · Votre veille du lundi</span><span>3 marchés</span></div>
+        <div class="item"><span class="dot g"></span><div><div class="t">Entretien des espaces verts, 4 lots</div><div class="m">On y va · date limite dans 12 jours</div></div></div>
+        <div class="item"><span class="dot o"></span><div><div class="t">Fournitures horticoles, lot paillage</div><div class="m">À regarder · si vous produisez du broyat</div></div></div>
+        <div class="item"><span class="dot r"></span><div><div class="t">Maîtrise d'œuvre voirie</div><div class="m">Pas pour vous · pas de lot paysage</div></div></div>
+      </div>
+    </div>
   </div>
 </div>
 
-<section>
-  <div class="grid">
-    <div class="card"><div class="num">2 610</div><p>appels d'offres d'espaces verts publiés au BOAMP en 12 mois, soit environ 10 par jour ouvré.</p></div>
-    <div class="card"><div class="num">8 à 15 h</div><p>de travail pour une réponse quand on la rédige seul, le soir ou le week-end.</p></div>
-    <div class="card"><div class="num">48 h</div><p>pour recevoir votre mémoire technique prêt à relire.</p></div>
+<div class="stats">
+  <div class="wrap">
+    <div class="grid">
+      <div class="card"><div class="num">2 610</div><p>appels d'offres d'espaces verts publiés au BOAMP en 12 mois, soit environ 10 par jour ouvré.</p></div>
+      <div class="card"><div class="num">8 à 15 h</div><p>de travail pour une réponse quand on la rédige seul, le soir ou le week-end.</p></div>
+      <div class="card"><div class="num">48 h</div><p>pour recevoir votre mémoire technique prêt à relire.</p></div>
+    </div>
   </div>
-</section>
-
-<section>
-  <h2>Comment ça marche</h2>
-  <div class="grid">
-    <div class="card"><h3>1. On repère</h3><p>Nous lisons chaque jour les avis de marché d'espaces verts de vos départements et ne gardons que ceux qui correspondent à votre taille et à vos moyens.</p></div>
-    <div class="card"><h3>2. On analyse</h3><p>Pour chaque marché : les critères de notation, les pièges du cahier des charges, et notre avis sur vos chances.</p></div>
-    <div class="card"><h3>3. On rédige</h3><p>Vous nous transmettez le dossier de consultation. Nous rédigeons le mémoire technique avec vos références, vos moyens et vos méthodes.</p></div>
-    <div class="card"><h3>4. Vous gardez la main</h3><p>Vous relisez, ajustez et fixez vos prix. Rien n'est déposé sans vous.</p></div>
-  </div>
-  <p style="margin-top:20px"><a href="exemple.html" style="color:var(--green);font-weight:600">Voir un exemple complet de dossier, sur un vrai marché →</a></p>
-</section>
-
-<section>
-  <h2>Tarifs</h2>
-  <div class="grid">
-    <div class="card"><h3>Veille</h3><div class="price">49 € <small>/ mois</small></div><ul><li>Les marchés de vos départements, chaque semaine</li><li>Un avis « on y va ou pas » pour chacun</li><li>Sans engagement</li></ul><a class="btn ghost" href="https://buy.stripe.com/3cIaEZbqA6N12MF0rO2VG00">Commencer</a></div>
-    <div class="card featured"><span class="tag">Le plus choisi</span><h3>Pro</h3><div class="price">249 € <small>/ mois</small></div><ul><li>La veille complète</li><li>2 mémoires techniques rédigés par mois</li><li>Votre base de références et de moyens, réutilisée à chaque dossier</li></ul><a class="btn" href="https://buy.stripe.com/bJe4gBamwfjxcnfa2o2VG01">Commencer</a></div>
-    <div class="card"><h3>Dossier à l'unité</h3><div class="price">390 € <small>/ dossier</small></div><ul><li>Analyse du dossier de consultation</li><li>Mémoire technique rédigé</li><li>Liste des pièces et contrôle de conformité</li></ul><p style="font-size:.9em;margin:.5em 0">Premier dossier : code <strong>PREMIERDOSSIER</strong> (-50 %)</p><a class="btn ghost" href="https://buy.stripe.com/4gMfZjeCM6N1bjb5M82VG02">Commander</a></div>
-  </div>
-  <p style="text-align:center;font-size:.85em;opacity:.75">TVA non applicable, art. 293 B du CGI. Paiement sécurisé par carte via Stripe.</p>
-</section>
-
-<section>
-  <h2>Questions fréquentes</h2>
-  <details><summary>Qui rédige les mémoires ?</summary><p>Un assistant spécialisé, basé sur l'intelligence artificielle, rédige à partir de vos informations. Chaque dossier est relu une seconde fois avant de vous être envoyé, puis c'est vous qui validez.</p></details>
-  <details><summary>Et le chiffrage ?</summary><p>Vos prix restent votre décision. Nous préparons la structure du bordereau, vous remplissez les montants.</p></details>
-  <details><summary>Mes documents restent-ils confidentiels ?</summary><p>Oui. Vos documents sont hébergés en Europe et ne servent jamais à rédiger la réponse d'une autre entreprise.</p></details>
-  <details><summary>Je n'ai jamais répondu à un marché public.</summary><p>C'est justement le bon moment. Nous vous indiquons les marchés accessibles à votre taille et les pièces administratives à préparer.</p></details>
-</section>
-
-<section id="veille">
-  <h2>Recevez la veille gratuite</h2>
-  <p class="lead">Chaque lundi, les appels d'offres d'espaces verts ouverts dans votre département. Gratuit, désinscription en un clic.</p>
-  <form id="inscription">
-    <input id="dep" type="text" required placeholder="Votre département (ex. 69)" aria-label="Département" style="flex:0 1 260px">
-    <button class="btn" type="submit">Je m'inscris</button>
-  </form>
-  <p class="note">Votre messagerie s'ouvre avec un e-mail prêt à envoyer à contact@boutureao.fr.</p>
-  <script>
-  document.getElementById('inscription').addEventListener('submit',function(e){e.preventDefault();var d=document.getElementById('dep').value.trim();location.href='mailto:contact@boutureao.fr?subject='+encodeURIComponent('Veille gratuite espaces verts - département '+d)+'&body='+encodeURIComponent('Bonjour,\n\nJe souhaite recevoir la veille gratuite des appels d\'offres espaces verts pour le département '+d+'.\n\nEntreprise :\n');});
-  </script>
-</section>
-
-<footer>Bouture, un service d'aide aux réponses aux marchés publics. · <a href="mentions-legales.html" style="color:inherit">Mentions légales et confidentialité</a> · <a href="mailto:contact@boutureao.fr" style="color:inherit">contact@boutureao.fr</a></footer>
 </div>
+
+<section class="alt">
+  <div class="wrap">
+    <h2>Pourquoi les marchés publics valent le coup</h2>
+    <p class="sub">Beaucoup d'entreprises de paysage n'y répondent jamais, faute de temps. C'est autant de concurrents en moins pour vous.</p>
+    <div class="why">
+      <div><div class="ic"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4" width="18" height="17" rx="2"/><path d="M3 9h18M8 2v4M16 2v4"/></svg></div><h3>Du travail sur plusieurs années</h3><p>Les marchés d'entretien durent souvent 3 ou 4 ans. Un marché gagné, c'est du planning rempli bien à l'avance.</p></div>
+      <div><div class="ic"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 2v20M17 6H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6"/></svg></div><h3>Un client qui paie</h3><p>Les acheteurs publics doivent payer dans un délai légal, en général 30 jours. Pas de relances interminables.</p></div>
+      <div><div class="ic"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s-7-4.5-7-11a7 7 0 0 1 14 0c0 6.5-7 11-7 11z"/><circle cx="12" cy="10" r="2.5"/></svg></div><h3>Près de chez vous</h3><p>Communes, intercommunalités, bailleurs sociaux, hôpitaux : il y a des marchés d'espaces verts dans chaque département.</p></div>
+    </div>
+  </div>
+</section>
+
+<section id="exemple-veille">
+  <div class="wrap">
+    <span class="eyebrow">Exemple réel</span>
+    <h2>Voici à quoi ressemble votre veille du lundi</h2>
+    <p class="sub">Extrait d'une veille envoyée le 25 novembre 2026 à une entreprise de paysage des Pyrénées-Orientales. Chaque marché est trié et commenté.</p>
+    <div class="veille">
+      <div class="vitem">
+        <span class="badge g">● On y va</span>
+        <div><h3>Lot « Voirie, réseaux et espaces verts » d'une plateforme santé</h3><div class="meta">Communauté de communes des Aspres, Thuir (66) · à 25 km de l'entreprise</div><p><b>Pourquoi :</b> chantier tout près, avec une partie espaces verts. <b>Attention :</b> le lot mêle voirie et réseaux, il faut se grouper avec un terrassier ou proposer la partie paysage en sous-traitance.</p></div>
+        <div class="date">Date limite <b>4 décembre</b></div>
+      </div>
+      <div class="vitem">
+        <span class="badge o">● À regarder</span>
+        <div><h3>Fournitures horticoles, lot paillage végétal</h3><div class="meta">Commune du Barcarès (66) · environ 460 000 € sur 4 ans, 5 lots</div><p><b>Pourquoi :</b> le lot paillage végétal peut convenir si vous produisez du broyat. <b>Attention :</b> c'est un marché de fourniture, pas d'entretien.</p></div>
+        <div class="date">Date limite <b>6 janvier</b></div>
+      </div>
+      <div class="vitem">
+        <span class="badge r">● Trop loin</span>
+        <div><h3>Entretien des espaces verts, 4 lots sur 48 mois</h3><div class="meta">Commune de Saint-Gilles (30) · à 200 km</div><p>Un vrai marché d'entretien, mais seulement si vous avez une équipe côté Nîmes.</p></div>
+        <div class="date">Date limite <b>7 décembre</b></div>
+      </div>
+    </div>
+    <p class="source">Source : avis publiés au BOAMP. Chaque marché de la veille contient le lien vers l'avis et vers le dossier de consultation.</p>
+    <div class="row" style="margin-top:22px"><a class="btn" href="#veille" data-goatcounter-click="cta-veille-exemple">Recevoir la mienne gratuitement</a></div>
+  </div>
+</section>
+
+<section class="alt" id="comment">
+  <div class="wrap">
+    <h2>Comment ça marche</h2>
+    <p class="sub">Vous gardez votre métier, nous prenons la paperasse.</p>
+    <div class="steps">
+      <div class="card"><h3>On repère</h3><p>Nous lisons chaque jour les avis de marché d'espaces verts de vos départements et ne gardons que ceux qui correspondent à votre taille et à vos moyens.</p></div>
+      <div class="card"><h3>On analyse</h3><p>Pour chaque marché : les critères de notation, les pièges du cahier des charges, et notre avis sur vos chances.</p></div>
+      <div class="card"><h3>On rédige</h3><p>Vous nous envoyez le lien du marché. Nous rédigeons le mémoire technique avec vos références, vos moyens et vos méthodes.</p></div>
+      <div class="card"><h3>Vous décidez</h3><p>Vous relisez, ajustez et fixez vos prix. Nous vous guidons pour le dépôt sur la plateforme de l'acheteur.</p></div>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="wrap dossier">
+    <div>
+      <span class="eyebrow">Ce que vous recevez</span>
+      <h2>Un dossier complet, sur un vrai marché</h2>
+      <p class="sub" style="margin-top:0">Nous avons préparé un dossier entier pour l'entretien des espaces verts de la Ville de Tourcoing, avec une entreprise fictive. Vous pouvez tout lire, gratuitement.</p>
+      <ul class="list">
+        <li><span class="k">1</span><div><b>L'analyse du marché</b><p>On y va ou pas, comment vous serez noté, les points de vigilance.</p></div></li>
+        <li><span class="k">2</span><div><b>Le mémoire technique</b><p>Organisé selon la grille de notation : moyens, méthodes, calendrier, environnement.</p></div></li>
+        <li><span class="k">3</span><div><b>La liste des pièces</b><p>Ce qu'il faut déposer, et qui prépare quoi.</p></div></li>
+      </ul>
+      <a class="btn" href="exemple.html" data-goatcounter-click="cta-exemple-section">Lire l'exemple de dossier</a>
+    </div>
+    <a class="paper" href="exemple.html" style="text-decoration:none;color:inherit" aria-label="Ouvrir l'exemple de dossier">
+      <div class="ttl">Entretien des espaces verts, lot Nord-Ouest</div>
+      <div class="note">Ville de Tourcoing · avis BOAMP 26-108159</div>
+      <span class="verdict">Avis : on y va</span>
+      <table>
+        <tr><td>Prix</td><td>60 %</td></tr>
+        <tr><td>Moyens humains et matériels</td><td>30 %</td></tr>
+        <tr><td>Note environnementale</td><td>10 %</td></tr>
+        <tr><td>Calendrier annuel des interventions</td><td>inclus</td></tr>
+        <tr><td>Schéma d'évacuation des déchets</td><td>inclus</td></tr>
+      </table>
+    </a>
+  </div>
+</section>
+
+<section class="alt">
+  <div class="wrap">
+    <h2>Seul ou avec Bouture</h2>
+    <p class="sub">Ce qui change concrètement pour vous.</p>
+    <div style="overflow-x:auto">
+    <table class="compare">
+      <thead><tr><th scope="col"></th><th scope="col">Seul</th><th scope="col" class="us">Avec Bouture</th></tr></thead>
+      <tbody>
+        <tr><td>Trouver les marchés</td><td>Plusieurs plateformes à surveiller</td><td class="us">Un e-mail le lundi, déjà trié</td></tr>
+        <tr><td>Savoir si ça vaut le coup</td><td>Lire 50 pages de règlement</td><td class="us">Un avis clair en 3 lignes</td></tr>
+        <tr><td>Rédiger le mémoire</td><td>8 à 15 h, souvent le soir</td><td class="us">Prêt en 48 h, 1 h de relecture</td></tr>
+        <tr><td>Oublier une pièce</td><td>Offre écartée</td><td class="us">Liste des pièces vérifiée</td></tr>
+      </tbody>
+    </table>
+    </div>
+  </div>
+</section>
+
+<section id="tarifs">
+  <div class="wrap">
+    <div class="center">
+      <h2>Tarifs simples, sans engagement</h2>
+      <p class="sub">Commencez par la veille gratuite. Passez à une offre payante quand un marché vous intéresse.</p>
+    </div>
+    <div class="prices">
+      <div class="plan">
+        <h3>Veille</h3>
+        <p class="for">Pour ne plus rater un marché</p>
+        <div class="price">49 € <small>/ mois</small></div>
+        <ul><li>Les marchés de vos départements, chaque lundi</li><li>Un avis « on y va ou pas » pour chacun</li><li>Les liens vers l'avis et le dossier</li><li>Sans engagement</li></ul>
+        <a class="btn ghost block" href="https://buy.stripe.com/3cIaEZbqA6N12MF0rO2VG00" data-goatcounter-click="achat-veille">Choisir Veille</a>
+      </div>
+      <div class="plan featured">
+        <span class="flag">Le meilleur rapport</span>
+        <h3>Pro</h3>
+        <p class="for">Pour répondre régulièrement</p>
+        <div class="price">249 € <small>/ mois</small></div>
+        <ul><li>La veille complète</li><li>2 mémoires techniques rédigés par mois, soit 125 € le dossier</li><li>Votre base de références et de moyens, réutilisée à chaque dossier</li><li>Sans engagement</li></ul>
+        <a class="btn block" href="https://buy.stripe.com/bJe4gBamwfjxcnfa2o2VG01" data-goatcounter-click="achat-pro">Choisir Pro</a>
+      </div>
+      <div class="plan">
+        <h3>Dossier à l'unité</h3>
+        <p class="for">Pour un marché précis</p>
+        <div class="price"><s>390 €</s>195 € <small>le 1<sup>er</sup></small></div>
+        <p class="promo">Premier dossier : code <code>PREMIERDOSSIER</code> au paiement. Ensuite 390 € le dossier.</p>
+        <ul><li>Analyse du dossier de consultation</li><li>Mémoire technique rédigé en 48 h</li><li>Liste des pièces et contrôle de conformité</li></ul>
+        <a class="btn ghost block" href="https://buy.stripe.com/4gMfZjeCM6N1bjb5M82VG02" data-goatcounter-click="achat-dossier">Commander un dossier</a>
+      </div>
+    </div>
+    <p class="roi">Un marché d'entretien gagné, c'est souvent plusieurs années de chiffre d'affaires. <b>Un seul suffit à rembourser des années d'abonnement.</b></p>
+    <p class="legal">Paiement sécurisé par carte via Stripe. Facture envoyée automatiquement. TVA non applicable, art. 293 B du CGI.</p>
+  </div>
+</section>
+
+<section class="alt">
+  <div class="wrap">
+    <h2>Est-ce pour vous ?</h2>
+    <div class="fit">
+      <div class="card"><h3>Oui, si…</h3><ul><li>Vous êtes une entreprise d'espaces verts, de paysage ou d'élagage, de 1 à 50 salariés</li><li>Vous voulez des chantiers réguliers à côté de vos clients privés</li><li>Vous n'avez pas le temps, ou pas l'envie, d'écrire des dossiers</li><li>Vous n'avez jamais répondu à un marché public, ou rarement</li></ul></div>
+      <div class="card"><h3>Pas vraiment, si…</h3><ul><li>Vous avez déjà une personne à plein temps sur les appels d'offres</li><li>Vous cherchez quelqu'un qui fixe vos prix à votre place</li><li>Vous ne pouvez pas fournir vos attestations fiscales et sociales à jour</li></ul></div>
+    </div>
+  </div>
+</section>
+
+<section id="questions">
+  <div class="wrap">
+    <h2 class="center">Questions fréquentes</h2>
+    <div class="faq">
+      <details><summary>Qui rédige les mémoires techniques ?</summary><p>Un assistant spécialisé, basé sur l'intelligence artificielle, rédige à partir de vos informations. Chaque dossier est relu une seconde fois avant de vous être envoyé, puis c'est vous qui validez.</p></details>
+      <details><summary>Et le chiffrage ?</summary><p>Vos prix restent votre décision. Nous préparons la structure du bordereau, vous remplissez les montants.</p></details>
+      <details><summary>Je n'ai jamais répondu à un marché public. Est-ce pour moi ?</summary><p>Oui, c'est même le bon moment pour commencer. Nous vous indiquons les marchés accessibles à votre taille et la liste des pièces administratives à préparer, une par une.</p></details>
+      <details><summary>Qu'est-ce que je dois vous envoyer pour un dossier ?</summary><p>Le lien de l'avis de marché, et quelques informations sur votre entreprise : vos références de chantiers, votre équipe, votre matériel. Nous vous envoyons un questionnaire simple la première fois, puis nous réutilisons ces informations.</p></details>
+      <details><summary>Combien de temps faut-il pour recevoir le mémoire ?</summary><p>48 heures après réception du dossier complet. Pensez à nous l'envoyer au moins 5 jours avant la date limite pour avoir le temps de relire et de déposer.</p></details>
+      <details><summary>Vous déposez l'offre à ma place ?</summary><p>Non. Le dépôt se fait avec votre compte sur la plateforme de l'acheteur, et c'est vous qui signez. Nous vous expliquons chaque étape.</p></details>
+      <details><summary>Mes documents restent-ils confidentiels ?</summary><p>Oui. Vos documents ne sont jamais partagés et ne servent jamais à rédiger la réponse d'une autre entreprise.</p></details>
+      <details><summary>Puis-je arrêter quand je veux ?</summary><p>Oui. Les abonnements Veille et Pro sont sans engagement : vous arrêtez quand vous voulez, sans frais, en nous écrivant un simple e-mail.</p></details>
+      <details><summary>Quels départements couvrez-vous ?</summary><p>Toute la France métropolitaine. Vous choisissez un ou plusieurs départements, et nous ajustons selon la distance que vous acceptez de faire.</p></details>
+    </div>
+  </div>
+</section>
+
+<section id="veille" style="padding-top:24px">
+  <div class="wrap">
+    <div class="signup">
+      <div>
+        <h2>Recevez la veille gratuite</h2>
+        <p>Chaque lundi, les appels d'offres d'espaces verts ouverts dans votre département, triés et commentés.</p>
+        <ul><li>Gratuit, sans carte bancaire</li><li>Désinscription en répondant « stop »</li><li>Vos coordonnées ne sont jamais revendues</li></ul>
+      </div>
+      <form class="form" id="inscription">
+        <label>Votre département<input id="dep" name="dep" type="text" inputmode="numeric" autocomplete="off" required placeholder="Ex. 47" maxlength="40"></label>
+        <label>Nom de votre entreprise<input id="ent" name="ent" type="text" autocomplete="organization" placeholder="Ex. Paysages Dupont"></label>
+        <button class="btn block" type="submit" data-goatcounter-click="inscription-veille">Je m'inscris gratuitement</button>
+        <p class="note">Votre messagerie s'ouvre avec un e-mail prêt à envoyer. Il ne reste qu'à appuyer sur « Envoyer ».</p>
+        <p class="alt">Rien ne s'ouvre ? Écrivez à <b>contact@boutureao.fr</b> <button type="button" id="copier">Copier l'adresse</button></p>
+      </form>
+    </div>
+    <p class="center note" style="margin-top:18px">Un marché précis en tête ? <a href="mailto:contact@boutureao.fr?subject=Analyse%20gratuite%20d%27un%20march%C3%A9&amp;body=Bonjour%2C%0A%0AVoici%20le%20lien%20du%20march%C3%A9%20%3A%20%0A%0AEntreprise%20%3A%20" data-goatcounter-click="analyse-gratuite">Envoyez-nous le lien, l'analyse est gratuite.</a></p>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <span>© 2026 Bouture, aide aux réponses aux marchés publics pour les entreprises d'espaces verts.</span>
+    <span><a href="exemple.html">Exemple de dossier</a> · <a href="mentions-legales.html">Mentions légales et confidentialité</a> · <a href="mailto:contact@boutureao.fr">contact@boutureao.fr</a></span>
+  </div>
+</footer>
+
+<div class="mbar" id="mbar">
+  <a class="btn ghost" href="exemple.html" data-goatcounter-click="cta-exemple-mobile">Voir un exemple</a>
+  <a class="btn" href="#veille" data-goatcounter-click="cta-veille-mobile">Veille gratuite</a>
+</div>
+
+<script>
+(function(){
+  var top=document.getElementById('top'),bar=document.getElementById('mbar'),veille=document.getElementById('veille');
+  function onScroll(){
+    var y=window.scrollY;
+    top.classList.toggle('scrolled',y>8);
+    var r=veille.getBoundingClientRect();
+    bar.classList.toggle('show',y>500&&r.top>window.innerHeight);
+  }
+  window.addEventListener('scroll',onScroll,{passive:true});onScroll();
+  document.getElementById('inscription').addEventListener('submit',function(e){
+    e.preventDefault();
+    var d=document.getElementById('dep').value.trim(),n=document.getElementById('ent').value.trim();
+    location.href='mailto:contact@boutureao.fr?subject='+encodeURIComponent('Veille gratuite espaces verts - département '+d)+'&body='+encodeURIComponent('Bonjour,\n\nJe souhaite recevoir la veille gratuite des appels d\'offres espaces verts pour le département '+d+'.\n\nEntreprise : '+n+'\n');
+  });
+  document.getElementById('copier').addEventListener('click',function(){
+    var b=this;
+    try{navigator.clipboard.writeText('contact@boutureao.fr').then(function(){b.textContent='Adresse copiée';});}catch(err){b.textContent='contact@boutureao.fr';}
+  });
+})();
+</script>
 <script data-goatcounter="https://boutureao.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
 </body>
 </html>
