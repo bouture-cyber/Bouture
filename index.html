@@ -2,9 +2,10 @@
 <html lang="fr">
 <head>
 <meta charset="utf-8">
+<script>document.documentElement.className+=' js'</script>
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Bouture : appels d'offres espaces verts et mémoires techniques pour paysagistes</title>
-<meta name="description" content="Chaque lundi, les appels d'offres d'espaces verts de votre département avec un avis clair. Et votre mémoire technique rédigé en 48 h. Veille gratuite, premier dossier à moitié prix.">
+<title>Appels d'offres espaces verts et mémoire technique pour paysagistes · Bouture</title>
+<meta name="description" content="Paysagistes : recevez chaque lundi les appels d'offres espaces verts de votre département, triés et commentés, et votre mémoire technique rédigé en 48 h pour répondre aux marchés publics. Veille gratuite.">
 <link rel="canonical" href="https://boutureao.fr/">
 <meta name="theme-color" content="#2f6b3f">
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
@@ -26,6 +27,7 @@
 <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
 <script type="application/ld+json">
 {"@context":"https://schema.org","@graph":[
+{"@type":"WebSite","@id":"https://boutureao.fr/#site","name":"Bouture","url":"https://boutureao.fr/","inLanguage":"fr-FR","publisher":{"@id":"https://boutureao.fr/#org"}},
 {"@type":"Organization","@id":"https://boutureao.fr/#org","name":"Bouture","url":"https://boutureao.fr/","logo":"https://boutureao.fr/apple-touch-icon.png","email":"contact@boutureao.fr","address":{"@type":"PostalAddress","addressLocality":"Agen","addressCountry":"FR"}},
 {"@type":"Service","name":"Veille et réponse aux appels d'offres d'espaces verts","serviceType":"Aide à la réponse aux marchés publics","provider":{"@id":"https://boutureao.fr/#org"},"areaServed":{"@type":"Country","name":"France"},"audience":{"@type":"BusinessAudience","name":"Entreprises d'espaces verts et de paysage"},
 "offers":[
@@ -236,6 +238,25 @@ footer a{color:inherit}
 .mbar .btn{flex:1;padding:12px 10px;font-size:15px}
 @media (max-width:760px){.mbar{display:flex}}
 @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}.btn,.mbar{transition:none}}
+
+.glink{text-decoration:none;color:inherit;display:flex;flex-direction:column;transition:border-color .2s,transform .2s}
+.glink:hover{border-color:var(--green);transform:translateY(-2px)}
+.glink p{flex:1;margin-bottom:14px!important}
+.glink .go{color:var(--green);font-weight:600;font-size:15px}
+/* Animations (désactivées si l'utilisateur préfère moins de mouvement) */
+.js .rv{opacity:0;transform:translateY(18px);transition:opacity .6s ease,transform .6s ease}
+.js .rv.in{opacity:1;transform:none}
+.js .rv.d1{transition-delay:.08s}.js .rv.d2{transition-delay:.16s}.js .rv.d3{transition-delay:.24s}
+.js .mail .item{opacity:0;transform:translateX(-10px);transition:opacity .45s ease,transform .45s ease}
+.js .mail.go .item{opacity:1;transform:none}
+.js .mail.go .item:nth-of-type(2){transition-delay:.5s}.js .mail.go .item:nth-of-type(3){transition-delay:1s}.js .mail.go .item:nth-of-type(4){transition-delay:1.5s}
+.mail .count{font-variant-numeric:tabular-nums}
+.js .mail{animation:float 6s ease-in-out 2.4s infinite}
+@keyframes float{0%,100%{transform:translateY(0)}50%{transform:translateY(-6px)}}
+.num{font-variant-numeric:tabular-nums}
+.btn.pulse{animation:pulse 2.4s ease-out 1.6s 2}
+@keyframes pulse{0%{box-shadow:0 0 0 0 color-mix(in srgb,var(--green) 45%,transparent)}100%{box-shadow:0 0 0 14px transparent}}
+@media (prefers-reduced-motion:reduce){.js .rv,.js .mail .item{opacity:1!important;transform:none!important;transition:none!important}.js .mail,.btn.pulse{animation:none}}
 </style>
 </head>
 <body>
@@ -247,7 +268,7 @@ footer a{color:inherit}
       <a class="hide-m" href="#comment">Comment ça marche</a>
       <a class="hide-m" href="exemple.html">Exemple</a>
       <a class="hide-m" href="#tarifs">Tarifs</a>
-      <a class="hide-m" href="#questions">Questions</a>
+      <a class="hide-m" href="#guides">Guides</a>
       <a class="btn sm" href="#veille" data-goatcounter-click="cta-veille-entete">Veille gratuite</a>
     </nav>
   </div>
@@ -266,7 +287,7 @@ footer a{color:inherit}
         <li>Vous relisez, vous fixez vos prix, vous déposez : rien ne part sans vous</li>
       </ul>
       <div class="row">
-        <a class="btn" href="#veille" data-goatcounter-click="cta-veille-hero">Recevoir la veille gratuite</a>
+        <a class="btn pulse" href="#veille" data-goatcounter-click="cta-veille-hero">Recevoir la veille gratuite</a>
         <a class="btn ghost" href="exemple.html" data-goatcounter-click="cta-exemple-hero">Voir un vrai dossier</a>
       </div>
       <div class="reassure"><span>Gratuit</span><span>Sans engagement</span><span>Premier dossier à moitié prix</span></div>
@@ -277,7 +298,7 @@ footer a{color:inherit}
         <img src="img/hero-900.jpg" width="900" height="1000" alt="Un paysagiste en tenue de travail pousse une brouette sur une pelouse" fetchpriority="high">
       </picture>
       <div class="mail" aria-label="Aperçu d'une veille du lundi">
-        <div class="from"><span><b>Bouture</b> · Votre veille du lundi</span><span>3 marchés</span></div>
+        <div class="from"><span><b>Bouture</b> · Votre veille du lundi</span><span><span class="count" id="mcount">0</span> marchés</span></div>
         <div class="item"><span class="dot g"></span><div><div class="t">Entretien des espaces verts, 4 lots</div><div class="m">On y va · date limite dans 12 jours</div></div></div>
         <div class="item"><span class="dot o"></span><div><div class="t">Fournitures horticoles, lot paillage</div><div class="m">À regarder · si vous produisez du broyat</div></div></div>
         <div class="item"><span class="dot r"></span><div><div class="t">Maîtrise d'œuvre voirie</div><div class="m">Pas pour vous · pas de lot paysage</div></div></div>
@@ -289,16 +310,16 @@ footer a{color:inherit}
 <div class="stats">
   <div class="wrap">
     <div class="grid">
-      <div class="card"><div class="num">2 610</div><p>appels d'offres d'espaces verts publiés au BOAMP en 12 mois, soit environ 10 par jour ouvré.</p></div>
-      <div class="card"><div class="num">8 à 15 h</div><p>de travail pour une réponse quand on la rédige seul, le soir ou le week-end.</p></div>
-      <div class="card"><div class="num">48 h</div><p>pour recevoir votre mémoire technique prêt à relire.</p></div>
+      <div class="card"><div class="num" data-to="2610" data-fmt="sp">2 610</div><p>appels d'offres d'espaces verts publiés au BOAMP en 12 mois, soit environ 10 par jour ouvré.</p></div>
+      <div class="card"><div class="num">8 à <span data-to="15">15</span> h</div><p>de travail pour une réponse quand on la rédige seul, le soir ou le week-end.</p></div>
+      <div class="card"><div class="num"><span data-to="48">48</span> h</div><p>pour recevoir votre mémoire technique prêt à relire.</p></div>
     </div>
   </div>
 </div>
 
 <section class="alt">
   <div class="wrap">
-    <h2>Pourquoi les marchés publics valent le coup</h2>
+    <h2>Pourquoi répondre aux marchés publics d'espaces verts</h2>
     <p class="sub">Beaucoup d'entreprises de paysage n'y répondent jamais, faute de temps. C'est autant de concurrents en moins pour vous.</p>
     <div class="why">
       <div><div class="ic"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4" width="18" height="17" rx="2"/><path d="M3 9h18M8 2v4M16 2v4"/></svg></div><h3>Du travail sur plusieurs années</h3><p>Les marchés d'entretien durent souvent 3 ou 4 ans. Un marché gagné, c'est du planning rempli bien à l'avance.</p></div>
@@ -311,7 +332,7 @@ footer a{color:inherit}
 <section id="exemple-veille">
   <div class="wrap">
     <span class="eyebrow">Exemple réel</span>
-    <h2>Voici à quoi ressemble votre veille du lundi</h2>
+    <h2>Votre veille des appels d'offres, chaque lundi</h2>
     <p class="sub">Extrait d'une veille envoyée le 25 novembre 2026 à une entreprise de paysage des Pyrénées-Orientales. Chaque marché est trié et commenté.</p>
     <div class="veille">
       <div class="vitem">
@@ -352,7 +373,7 @@ footer a{color:inherit}
   <div class="wrap dossier">
     <div>
       <span class="eyebrow">Ce que vous recevez</span>
-      <h2>Un dossier complet, sur un vrai marché</h2>
+      <h2>Un mémoire technique complet, sur un vrai marché</h2>
       <p class="sub" style="margin-top:0">Nous avons préparé un dossier entier pour l'entretien des espaces verts de la Ville de Tourcoing, avec une entreprise fictive. Vous pouvez tout lire, gratuitement.</p>
       <ul class="list">
         <li><span class="k">1</span><div><b>L'analyse du marché</b><p>On y va ou pas, comment vous serez noté, les points de vigilance.</p></div></li>
@@ -440,6 +461,18 @@ footer a{color:inherit}
   </div>
 </section>
 
+<section class="alt" id="guides">
+  <div class="wrap">
+    <h2>Guides gratuits pour répondre aux marchés publics</h2>
+    <p class="sub">Tout ce qu'il faut savoir pour se lancer, écrit pour les entreprises d'espaces verts.</p>
+    <div class="grid guides">
+      <a class="card glink" href="/appels-offres-espaces-verts/"><h3>Trouver les appels d'offres espaces verts</h3><p>Où ils sont publiés, et comment choisir ceux que vous pouvez gagner.</p><span class="go">Lire le guide →</span></a>
+      <a class="card glink" href="/repondre-appel-offres-paysagiste/"><h3>Répondre à un appel d'offres quand on est paysagiste</h3><p>Les 7 étapes, la liste des pièces (DC1, DC2…) et le dépôt en ligne.</p><span class="go">Lire le guide →</span></a>
+      <a class="card glink" href="/memoire-technique-espaces-verts/"><h3>Rédiger un mémoire technique espaces verts</h3><p>Plan type calqué sur la grille de notation et 7 erreurs à éviter.</p><span class="go">Lire le guide →</span></a>
+    </div>
+  </div>
+</section>
+
 <section id="questions">
   <div class="wrap">
     <h2 class="center">Questions fréquentes</h2>
@@ -481,7 +514,7 @@ footer a{color:inherit}
 <footer>
   <div class="wrap">
     <span>© 2026 Bouture, aide aux réponses aux marchés publics pour les entreprises d'espaces verts.</span>
-    <span><a href="exemple.html">Exemple de dossier</a> · <a href="mentions-legales.html">Mentions légales et confidentialité</a> · <a href="mailto:contact@boutureao.fr">contact@boutureao.fr</a></span>
+    <span><a href="exemple.html">Exemple de dossier</a> · <a href="/appels-offres-espaces-verts/">Appels d'offres espaces verts</a> · <a href="/memoire-technique-espaces-verts/">Mémoire technique</a> · <a href="/repondre-appel-offres-paysagiste/">Répondre à un appel d'offres</a> · <a href="mentions-legales.html">Mentions légales et confidentialité</a> · <a href="mailto:contact@boutureao.fr">contact@boutureao.fr</a></span>
   </div>
 </footer>
 
@@ -500,6 +533,40 @@ footer a{color:inherit}
     bar.classList.toggle('show',y>500&&r.top>window.innerHeight);
   }
   window.addEventListener('scroll',onScroll,{passive:true});onScroll();
+  /* Animations douces */
+  var reduce=window.matchMedia&&window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  var hasIO='IntersectionObserver' in window;
+  var mail=document.querySelector('.mail'),mc=document.getElementById('mcount');
+  function countUp(el,to,dur,fmt){
+    if(reduce){return;}
+    var t0=null;
+    function f(t){if(!t0)t0=t;var k=Math.min(1,(t-t0)/dur);k=1-Math.pow(1-k,3);var v=Math.round(to*k);
+      el.textContent=fmt?v.toLocaleString('fr-FR').replace(/ | /g,' '):v;if(k<1)requestAnimationFrame(f);}
+    el.textContent='0';requestAnimationFrame(f);
+  }
+  if(mail){
+    setTimeout(function(){mail.classList.add('go');
+      [1,2,3].forEach(function(n,i){setTimeout(function(){mc.textContent=n;},reduce?0:i*500+150);});
+    },reduce?0:500);
+  }
+  if(!hasIO||reduce){
+    document.documentElement.classList.remove('js');
+    if(mc)mc.textContent='3';
+  } else {
+    var sel='.stats .card, .why > div, .vitem, .steps .card, .dossier > *, .compare, .plan, .roi, .fit .card, .guides .card, .faq details, .signup, main section h2, main section .sub';
+    var groups={};
+    document.querySelectorAll(sel).forEach(function(el){
+      el.classList.add('rv');
+      var par=el.parentElement,idx=Array.prototype.indexOf.call(par.children,el);
+      if(idx>0&&idx<4)el.classList.add('d'+idx);
+    });
+    var io=new IntersectionObserver(function(es){es.forEach(function(e){
+      if(!e.isIntersecting)return;var el=e.target;el.classList.add('in');io.unobserve(el);
+      el.querySelectorAll&&el.querySelectorAll('[data-to]').forEach(function(n){countUp(n,+n.getAttribute('data-to'),1400,n.getAttribute('data-fmt'));});
+    });},{rootMargin:'0px 0px -30px 0px',threshold:0});
+    document.querySelectorAll('.rv').forEach(function(el){io.observe(el);});
+  }
+
   document.getElementById('inscription').addEventListener('submit',function(e){
     e.preventDefault();
     var d=document.getElementById('dep').value.trim(),n=document.getElementById('ent').value.trim();
